@@ -1,0 +1,1492 @@
+{
+  "id": "model-1796727252632",
+  "name": "Executive OLS 10F",
+  "createdAt": "2026-12-08T10:54:12.632Z",
+  "datasetName": "Metro Residential Housing (560 MLS Listings)",
+  "config": {
+    "selectedFeatures": [
+      "area_sqft",
+      "neighborhood_score",
+      "bathrooms",
+      "condition_score",
+      "garage_spaces",
+      "property_age",
+      "stories",
+      "bedrooms",
+      "distance_to_center_mi",
+      "has_pool"
+    ],
+    "testSplitRatio": 0.2,
+    "ridgeAlpha": 0,
+    "logTransformTarget": false,
+    "randomSeed": 42,
+    "cleaning": {
+      "removeDuplicates": true,
+      "imputeMissing": true,
+      "outlierStrategy": "iqr_cap"
+    }
+  },
+  "intercept": 78027.7804303621,
+  "coefficients": {
+    "area_sqft": 202.62469943739316,
+    "neighborhood_score": 51678.09029354282,
+    "bathrooms": 26499.564356640894,
+    "condition_score": 18245.786027888138,
+    "garage_spaces": 9721.772558237504,
+    "property_age": -1101.3471430753673,
+    "stories": 3481.199129239874,
+    "lot_size_sqft": 0,
+    "bedrooms": -4119.088392335989,
+    "distance_to_center_mi": -5975.427999014355,
+    "has_pool": 16538.816823853133
+  },
+  "featureMeans": {
+    "area_sqft": 2405.148401826484,
+    "neighborhood_score": 2.5159817351598175,
+    "bathrooms": 2.4794520547945207,
+    "condition_score": 3.7579908675799087,
+    "garage_spaces": 2.1004566210045663,
+    "property_age": 37.48858447488585,
+    "stories": 1.8835616438356164,
+    "lot_size_sqft": 0,
+    "bedrooms": 3.2579908675799087,
+    "distance_to_center_mi": 7.150228310502289,
+    "has_pool": 0.13926940639269406
+  },
+  "featureStds": {
+    "area_sqft": 617.2589540625859,
+    "neighborhood_score": 1.0072825529820617,
+    "bathrooms": 0.8066018621708949,
+    "condition_score": 0.8317870150226823,
+    "garage_spaces": 0.8055583629669505,
+    "property_age": 18.555097181133664,
+    "stories": 0.6293028430523121,
+    "lot_size_sqft": 1,
+    "bedrooms": 1.0435012266332278,
+    "distance_to_center_mi": 3.6558642202881315,
+    "has_pool": 0.34662335288379936
+  },
+  "targetMean": 761510.2739726028,
+  "targetStd": 208319.33001535968,
+  "residualStdError": 42061.27099297309,
+  "metrics": {
+    "r2": 0.9628284136428489,
+    "adjustedR2": 0.9590737079502074,
+    "rmse": 32485.13399305295,
+    "mae": 25168.963150300773,
+    "mape": 3.478672098093937,
+    "explainedVariance": 0.9632663302444077,
+    "trainR2": 0.9601661685310695,
+    "trainRmse": 41529.74592727572,
+    "cvR2Mean": 0.9582917784766309,
+    "cvR2Std": 0.02341050034811809,
+    "cvRmseMean": 39817.01231922248,
+    "sampleCountTrain": 438,
+    "sampleCountTest": 110
+  },
+  "featureImportance": [
+    {
+      "key": "area_sqft",
+      "label": "Living Area",
+      "coefficient": 202.62469943739316,
+      "standardizedBeta": 0.6003855236705562,
+      "stdError": 5.926172163285109,
+      "tStat": 34.191497286010396,
+      "pValue": 2.5069247200373998e-124,
+      "pearsonR": 0.9146488987483044,
+      "vif": 3.3052170064681103,
+      "mean": 2405.148401826484,
+      "std": 617.2589540625859
+    },
+    {
+      "key": "neighborhood_score",
+      "label": "Neighborhood Tier",
+      "coefficient": 51678.09029354282,
+      "standardizedBeta": 0.2498781016638219,
+      "stdError": 3454.718632475547,
+      "tStat": 14.958697303957242,
+      "pValue": 5.58475582936539e-41,
+      "pearsonR": 0.7977683756356604,
+      "vif": 2.991194413550922,
+      "mean": 2.5159817351598175,
+      "std": 1.0072825529820617
+    },
+    {
+      "key": "distance_to_center_mi",
+      "label": "Distance to CBD",
+      "coefficient": -5975.427999014355,
+      "standardizedBeta": -0.10486474500899075,
+      "stdError": 769.2900592361614,
+      "tStat": -7.767457706326582,
+      "pValue": 6.007261681505102e-14,
+      "pearsonR": -0.6078705200817168,
+      "vif": 1.9537860719720694,
+      "mean": 7.150228310502289,
+      "std": 3.6558642202881315
+    },
+    {
+      "key": "bathrooms",
+      "label": "Bathrooms",
+      "coefficient": 26499.564356640894,
+      "standardizedBeta": 0.10260496688045243,
+      "stdError": 4409.957287040833,
+      "tStat": 6.009029709769052,
+      "pValue": 4.00277164141069e-9,
+      "pearsonR": 0.7100332116175755,
+      "vif": 3.1253874216553013,
+      "mean": 2.4794520547945207,
+      "std": 0.8066018621708949
+    },
+    {
+      "key": "property_age",
+      "label": "Property Age",
+      "coefficient": -1101.3471430753673,
+      "standardizedBeta": -0.0980974894092671,
+      "stdError": 112.24860857436154,
+      "tStat": -9.811677463652085,
+      "pValue": 1.2539223962238186e-20,
+      "pearsonR": -0.27483187434155254,
+      "vif": 1.071531770333678,
+      "mean": 37.48858447488585,
+      "std": 18.555097181133664
+    },
+    {
+      "key": "condition_score",
+      "label": "Property Condition",
+      "coefficient": 18245.786027888138,
+      "standardizedBeta": 0.07285261476100487,
+      "stdError": 2699.923247537859,
+      "tStat": 6.757890634308593,
+      "pValue": 4.6060506169001744e-11,
+      "pearsonR": 0.40869249348215214,
+      "vif": 1.2457869080053112,
+      "mean": 3.7579908675799087,
+      "std": 0.8317870150226823
+    },
+    {
+      "key": "garage_spaces",
+      "label": "Garage Capacity",
+      "coefficient": 9721.772558237504,
+      "standardizedBeta": 0.03759351178104021,
+      "stdError": 3154.5101196057835,
+      "tStat": 3.081864438416329,
+      "pValue": 0.0021902789859851762,
+      "pearsonR": 0.5981643021248161,
+      "vif": 1.5950508189260928,
+      "mean": 2.1004566210045663,
+      "std": 0.8055583629669505
+    },
+    {
+      "key": "has_pool",
+      "label": "Swimming Pool",
+      "coefficient": 16538.816823853133,
+      "standardizedBeta": 0.027519002388267468,
+      "stdError": 5974.981125668467,
+      "tStat": 2.7680115595348944,
+      "pValue": 0.005885319083393343,
+      "pearsonR": 0.2145258529259564,
+      "vif": 1.0595107472027836,
+      "mean": 0.13926940639269406,
+      "std": 0.34662335288379936
+    },
+    {
+      "key": "bedrooms",
+      "label": "Bedrooms",
+      "coefficient": -4119.088392335989,
+      "standardizedBeta": -0.020633101065063796,
+      "stdError": 3518.2951561192717,
+      "tStat": -1.1707626022142499,
+      "pValue": 0.2423471727129627,
+      "pearsonR": 0.7089671991792139,
+      "vif": 3.3294087899099365,
+      "mean": 3.2579908675799087,
+      "std": 1.0435012266332278
+    },
+    {
+      "key": "stories",
+      "label": "Stories",
+      "coefficient": 3481.199129239874,
+      "standardizedBeta": 0.010516203700829684,
+      "stdError": 3659.3814250453343,
+      "tStat": 0.9513080832224935,
+      "pValue": 0.3419861562306177,
+      "pearsonR": 0.43600961908579233,
+      "vif": 1.3099399862820469,
+      "mean": 1.8835616438356164,
+      "std": 0.6293028430523121
+    }
+  ],
+  "foldMetrics": [
+    {
+      "fold": 1,
+      "r2": 0.9185583199245849,
+      "rmse": 61491.318215048144,
+      "mae": 34546.49031649104
+    },
+    {
+      "fold": 2,
+      "r2": 0.9719829671496677,
+      "rmse": 31547.550911010236,
+      "mae": 25769.26643666429
+    },
+    {
+      "fold": 3,
+      "r2": 0.9593881064598417,
+      "rmse": 43525.78484737555,
+      "mae": 25240.132162360787
+    },
+    {
+      "fold": 4,
+      "r2": 0.9783032435323763,
+      "rmse": 30297.726468626348,
+      "mae": 23940.478051123646
+    },
+    {
+      "fold": 5,
+      "r2": 0.9632262553166832,
+      "rmse": 32222.681154052083,
+      "mae": 24909.176182680512
+    }
+  ],
+  "testPredictions": [
+    {
+      "id": "MLS-10688",
+      "actual": 517500,
+      "predicted": 507116.2583719936,
+      "residual": 10383.741628006392,
+      "absErrorPct": 2.006520121353892,
+      "split": "test",
+      "area_sqft": 1570,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10472",
+      "actual": 1003000,
+      "predicted": 981356.7047698142,
+      "residual": 21643.295230185846,
+      "absErrorPct": 2.157855955153125,
+      "split": "test",
+      "area_sqft": 2610,
+      "neighborhood_tier": "Prime"
+    },
+    {
+      "id": "MLS-10583",
+      "actual": 886500,
+      "predicted": 826146.8014105125,
+      "residual": 60353.19858948747,
+      "absErrorPct": 6.808031425774108,
+      "split": "test",
+      "area_sqft": 2560,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10499",
+      "actual": 713500,
+      "predicted": 726541.1876705849,
+      "residual": -13041.187670584884,
+      "absErrorPct": 1.8277768283931164,
+      "split": "test",
+      "area_sqft": 2130,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10710",
+      "actual": 720500,
+      "predicted": 702480.9084981029,
+      "residual": 18019.091501897085,
+      "absErrorPct": 2.500914851061358,
+      "split": "test",
+      "area_sqft": 2130,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10715",
+      "actual": 486500,
+      "predicted": 498207.9783269649,
+      "residual": -11707.97832696489,
+      "absErrorPct": 2.406573140177778,
+      "split": "test",
+      "area_sqft": 1660,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10480",
+      "actual": 584000,
+      "predicted": 609004.2999551718,
+      "residual": -25004.299955171766,
+      "absErrorPct": 4.2815582115020145,
+      "split": "test",
+      "area_sqft": 1810,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10834",
+      "actual": 778500,
+      "predicted": 787943.5809145706,
+      "residual": -9443.5809145706,
+      "absErrorPct": 1.2130482870354014,
+      "split": "test",
+      "area_sqft": 2660,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10459",
+      "actual": 878500,
+      "predicted": 886722.309271249,
+      "residual": -8222.309271248989,
+      "absErrorPct": 0.9359486933692646,
+      "split": "test",
+      "area_sqft": 2780,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10769",
+      "actual": 641500,
+      "predicted": 623851.8325423354,
+      "residual": 17648.16745766462,
+      "absErrorPct": 2.7510783254348588,
+      "split": "test",
+      "area_sqft": 2200,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10614",
+      "actual": 519500,
+      "predicted": 469644.26046084997,
+      "residual": 49855.73953915003,
+      "absErrorPct": 9.59686997866218,
+      "split": "test",
+      "area_sqft": 1290,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10443",
+      "actual": 877500,
+      "predicted": 903702.9214638206,
+      "residual": -26202.921463820618,
+      "absErrorPct": 2.9860879161049136,
+      "split": "test",
+      "area_sqft": 2990,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10894",
+      "actual": 787500,
+      "predicted": 786852.9780562754,
+      "residual": 647.0219437245978,
+      "absErrorPct": 0.08216151666344099,
+      "split": "test",
+      "area_sqft": 2890,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10756",
+      "actual": 920500,
+      "predicted": 946615.7415372005,
+      "residual": -26115.74153720052,
+      "absErrorPct": 2.8371256422814253,
+      "split": "test",
+      "area_sqft": 2750,
+      "neighborhood_tier": "Prime"
+    },
+    {
+      "id": "MLS-10542",
+      "actual": 910000,
+      "predicted": 952439.4160506051,
+      "residual": -42439.41605060513,
+      "absErrorPct": 4.663672093473091,
+      "split": "test",
+      "area_sqft": 3080,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10717",
+      "actual": 834500,
+      "predicted": 792489.6293227408,
+      "residual": 42010.37067725917,
+      "absErrorPct": 5.034196606022669,
+      "split": "test",
+      "area_sqft": 2140,
+      "neighborhood_tier": "Prime"
+    },
+    {
+      "id": "MLS-10446",
+      "actual": 751500,
+      "predicted": 737977.0569520211,
+      "residual": 13522.943047978915,
+      "absErrorPct": 1.7994601527583385,
+      "split": "test",
+      "area_sqft": 2560,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10938",
+      "actual": 939000,
+      "predicted": 945533.648729454,
+      "residual": -6533.6487294540275,
+      "absErrorPct": 0.6958092363635813,
+      "split": "test",
+      "area_sqft": 2900,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10929",
+      "actual": 817000,
+      "predicted": 846561.3711444944,
+      "residual": -29561.37114449439,
+      "absErrorPct": 3.618282881823059,
+      "split": "test",
+      "area_sqft": 2540,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10598",
+      "actual": 495500,
+      "predicted": 498537.904267547,
+      "residual": -3037.904267547012,
+      "absErrorPct": 0.6130987421891043,
+      "split": "test",
+      "area_sqft": 1760,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10921",
+      "actual": 638500,
+      "predicted": 670283.8810350713,
+      "residual": -31783.881035071332,
+      "absErrorPct": 4.977898361013521,
+      "split": "test",
+      "area_sqft": 2150,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10858",
+      "actual": 825500,
+      "predicted": 799232.2790053794,
+      "residual": 26267.720994620584,
+      "absErrorPct": 3.1820376734852314,
+      "split": "test",
+      "area_sqft": 2600,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10721",
+      "actual": 954500,
+      "predicted": 1023349.131645197,
+      "residual": -68849.13164519705,
+      "absErrorPct": 7.21310965376606,
+      "split": "test",
+      "area_sqft": 3190,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10790",
+      "actual": 825500,
+      "predicted": 816848.7860741453,
+      "residual": 8651.213925854652,
+      "absErrorPct": 1.0479968414118295,
+      "split": "test",
+      "area_sqft": 2560,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10609",
+      "actual": 459500,
+      "predicted": 475993.0948808712,
+      "residual": -16493.094880871184,
+      "absErrorPct": 3.589356883758691,
+      "split": "test",
+      "area_sqft": 1620,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10537",
+      "actual": 881000,
+      "predicted": 912333.3131191848,
+      "residual": -31333.313119184808,
+      "absErrorPct": 3.5565622155714878,
+      "split": "test",
+      "area_sqft": 2780,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10740",
+      "actual": 679000,
+      "predicted": 706000.9810062086,
+      "residual": -27000.981006208574,
+      "absErrorPct": 3.9765804132855043,
+      "split": "test",
+      "area_sqft": 2440,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10551",
+      "actual": 1030500,
+      "predicted": 1039767.480050022,
+      "residual": -9267.480050022015,
+      "absErrorPct": 0.8993187821467263,
+      "split": "test",
+      "area_sqft": 3000,
+      "neighborhood_tier": "Prime"
+    },
+    {
+      "id": "MLS-10679",
+      "actual": 522500,
+      "predicted": 584172.9578740017,
+      "residual": -61672.9578740017,
+      "absErrorPct": 11.803436913684537,
+      "split": "test",
+      "area_sqft": 2020,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10558",
+      "actual": 1000000,
+      "predicted": 886887.3042444527,
+      "residual": 113112.69575554726,
+      "absErrorPct": 11.311269575554727,
+      "split": "test",
+      "area_sqft": 2375,
+      "neighborhood_tier": "Prime"
+    },
+    {
+      "id": "MLS-10672",
+      "actual": 822500,
+      "predicted": 888152.5815458645,
+      "residual": -65652.58154586446,
+      "absErrorPct": 7.982076783691729,
+      "split": "test",
+      "area_sqft": 2740,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10604",
+      "actual": 693000,
+      "predicted": 714430.5740815868,
+      "residual": -21430.57408158679,
+      "absErrorPct": 3.0924349324079063,
+      "split": "test",
+      "area_sqft": 2340,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10903",
+      "actual": 629500,
+      "predicted": 654759.7253572291,
+      "residual": -25259.725357229123,
+      "absErrorPct": 4.012664870091998,
+      "split": "test",
+      "area_sqft": 2170,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10666",
+      "actual": 833500,
+      "predicted": 805041.5055925389,
+      "residual": 28458.49440746114,
+      "absErrorPct": 3.4143364616030167,
+      "split": "test",
+      "area_sqft": 2520,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10871",
+      "actual": 635000,
+      "predicted": 613351.4048187669,
+      "residual": 21648.595181233133,
+      "absErrorPct": 3.4092275875957685,
+      "split": "test",
+      "area_sqft": 2190,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10458",
+      "actual": 894000,
+      "predicted": 929091.2170352744,
+      "residual": -35091.21703527437,
+      "absErrorPct": 3.925192062111227,
+      "split": "test",
+      "area_sqft": 2960,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10791",
+      "actual": 727000,
+      "predicted": 720345.8569784682,
+      "residual": 6654.143021531752,
+      "absErrorPct": 0.9152878984225244,
+      "split": "test",
+      "area_sqft": 2070,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10648",
+      "actual": 771500,
+      "predicted": 843628.4115353156,
+      "residual": -72128.41153531556,
+      "absErrorPct": 9.34911361442846,
+      "split": "test",
+      "area_sqft": 2950,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10486",
+      "actual": 573500,
+      "predicted": 583273.7248284983,
+      "residual": -9773.724828498322,
+      "absErrorPct": 1.7042240328680598,
+      "split": "test",
+      "area_sqft": 2200,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10896",
+      "actual": 809500,
+      "predicted": 816325.0065177501,
+      "residual": -6825.006517750095,
+      "absErrorPct": 0.8431138378937733,
+      "split": "test",
+      "area_sqft": 2560,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10534",
+      "actual": 1014000,
+      "predicted": 1010328.5419374007,
+      "residual": 3671.4580625992967,
+      "absErrorPct": 0.36207673201176493,
+      "split": "test",
+      "area_sqft": 3130,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10849",
+      "actual": 1008500,
+      "predicted": 968105.7795826896,
+      "residual": 40394.22041731037,
+      "absErrorPct": 4.005376342817091,
+      "split": "test",
+      "area_sqft": 2890,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10747",
+      "actual": 737000,
+      "predicted": 738184.1663516328,
+      "residual": -1184.1663516327972,
+      "absErrorPct": 0.1606738604657798,
+      "split": "test",
+      "area_sqft": 2110,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10898",
+      "actual": 657500,
+      "predicted": 655728.431118995,
+      "residual": 1771.5688810050488,
+      "absErrorPct": 0.2694401339931633,
+      "split": "test",
+      "area_sqft": 2280,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10835",
+      "actual": 768500,
+      "predicted": 758112.3478361786,
+      "residual": 10387.652163821389,
+      "absErrorPct": 1.3516788762291982,
+      "split": "test",
+      "area_sqft": 2490,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10697",
+      "actual": 889500,
+      "predicted": 952991.7661758503,
+      "residual": -63491.766175850295,
+      "absErrorPct": 7.137916377273783,
+      "split": "test",
+      "area_sqft": 2810,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10634",
+      "actual": 1050500,
+      "predicted": 1093848.66363084,
+      "residual": -43348.6636308399,
+      "absErrorPct": 4.126479165239401,
+      "split": "test",
+      "area_sqft": 3480,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10576",
+      "actual": 661500,
+      "predicted": 644026.4783972045,
+      "residual": 17473.52160279546,
+      "absErrorPct": 2.641499864368172,
+      "split": "test",
+      "area_sqft": 1900,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10408",
+      "actual": 640500,
+      "predicted": 607090.6685708972,
+      "residual": 33409.33142910281,
+      "absErrorPct": 5.216132931944232,
+      "split": "test",
+      "area_sqft": 2140,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10455",
+      "actual": 458000,
+      "predicted": 424612.56134871655,
+      "residual": 33387.438651283446,
+      "absErrorPct": 7.289833766655775,
+      "split": "test",
+      "area_sqft": 1460,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10468",
+      "actual": 988500,
+      "predicted": 972917.2011642735,
+      "residual": 15582.798835726455,
+      "absErrorPct": 1.576408582268736,
+      "split": "test",
+      "area_sqft": 2990,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10862",
+      "actual": 765000,
+      "predicted": 775368.9952094126,
+      "residual": -10368.99520941265,
+      "absErrorPct": 1.3554242103807383,
+      "split": "test",
+      "area_sqft": 2510,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10612",
+      "actual": 795000,
+      "predicted": 808173.9314049763,
+      "residual": -13173.93140497629,
+      "absErrorPct": 1.6570982899341244,
+      "split": "test",
+      "area_sqft": 2290,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10865",
+      "actual": 475500,
+      "predicted": 471640.30993725825,
+      "residual": 3859.690062741749,
+      "absErrorPct": 0.8117118954241322,
+      "split": "test",
+      "area_sqft": 1380,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10444",
+      "actual": 627000,
+      "predicted": 665020.1420156737,
+      "residual": -38020.142015673686,
+      "absErrorPct": 6.063818503297239,
+      "split": "test",
+      "area_sqft": 2190,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10859",
+      "actual": 597000,
+      "predicted": 667797.2978843366,
+      "residual": -70797.29788433656,
+      "absErrorPct": 11.858843866723042,
+      "split": "test",
+      "area_sqft": 2070,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10744",
+      "actual": 716500,
+      "predicted": 719316.4415216851,
+      "residual": -2816.441521685105,
+      "absErrorPct": 0.3930832549455834,
+      "split": "test",
+      "area_sqft": 2290,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10941",
+      "actual": 462000,
+      "predicted": 476956.1741312286,
+      "residual": -14956.174131228589,
+      "absErrorPct": 3.237267127971556,
+      "split": "test",
+      "area_sqft": 1680,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10907",
+      "actual": 965500,
+      "predicted": 974420.5858368989,
+      "residual": -8920.585836898885,
+      "absErrorPct": 0.9239343176487711,
+      "split": "test",
+      "area_sqft": 2560,
+      "neighborhood_tier": "Prime"
+    },
+    {
+      "id": "MLS-10438",
+      "actual": 884500,
+      "predicted": 875905.2092753189,
+      "residual": 8594.790724681108,
+      "absErrorPct": 0.9717117834574459,
+      "split": "test",
+      "area_sqft": 2720,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10547",
+      "actual": 908000,
+      "predicted": 979591.1002920993,
+      "residual": -71591.10029209929,
+      "absErrorPct": 7.88448241102415,
+      "split": "test",
+      "area_sqft": 3110,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10543",
+      "actual": 928000,
+      "predicted": 944534.1941215023,
+      "residual": -16534.19412150234,
+      "absErrorPct": 1.7817019527480968,
+      "split": "test",
+      "area_sqft": 2760,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10503",
+      "actual": 493500,
+      "predicted": 489147.98735479254,
+      "residual": 4352.012645207462,
+      "absErrorPct": 0.8818667974077937,
+      "split": "test",
+      "area_sqft": 1300,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10656",
+      "actual": 903500,
+      "predicted": 916791.8162050361,
+      "residual": -13291.816205036128,
+      "absErrorPct": 1.4711473386868985,
+      "split": "test",
+      "area_sqft": 3310,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10832",
+      "actual": 571000,
+      "predicted": 605619.7111163557,
+      "residual": -34619.71111635573,
+      "absErrorPct": 6.062996692881914,
+      "split": "test",
+      "area_sqft": 2400,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10773",
+      "actual": 739000,
+      "predicted": 789763.6543879743,
+      "residual": -50763.6543879743,
+      "absErrorPct": 6.869236047087185,
+      "split": "test",
+      "area_sqft": 2750,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10554",
+      "actual": 630000,
+      "predicted": 629933.9914637577,
+      "residual": 66.00853624229785,
+      "absErrorPct": 0.010477545435285373,
+      "split": "test",
+      "area_sqft": 1730,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10507",
+      "actual": 667000,
+      "predicted": 635531.5446578937,
+      "residual": 31468.45534210629,
+      "absErrorPct": 4.717909346642622,
+      "split": "test",
+      "area_sqft": 2450,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10728",
+      "actual": 572000,
+      "predicted": 566832.5764645037,
+      "residual": 5167.423535496346,
+      "absErrorPct": 0.9033957229888716,
+      "split": "test",
+      "area_sqft": 2060,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10525",
+      "actual": 854500,
+      "predicted": 877052.5264841362,
+      "residual": -22552.526484136237,
+      "absErrorPct": 2.639265826113076,
+      "split": "test",
+      "area_sqft": 2790,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10704",
+      "actual": 938000,
+      "predicted": 955671.6475141122,
+      "residual": -17671.647514112177,
+      "absErrorPct": 1.8839709503317887,
+      "split": "test",
+      "area_sqft": 2950,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10684",
+      "actual": 437000,
+      "predicted": 384606.6696834152,
+      "residual": 52393.33031658479,
+      "absErrorPct": 11.989320438577755,
+      "split": "test",
+      "area_sqft": 1400,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10927",
+      "actual": 799000,
+      "predicted": 780216.076536978,
+      "residual": 18783.923463021987,
+      "absErrorPct": 2.350929094245555,
+      "split": "test",
+      "area_sqft": 2510,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10420",
+      "actual": 809500,
+      "predicted": 820932.7652144155,
+      "residual": -11432.7652144155,
+      "absErrorPct": 1.4123243007307598,
+      "split": "test",
+      "area_sqft": 2960,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10631",
+      "actual": 594000,
+      "predicted": 590669.5853107221,
+      "residual": 3330.414689277881,
+      "absErrorPct": 0.5606758736158048,
+      "split": "test",
+      "area_sqft": 1950,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10935",
+      "actual": 625000,
+      "predicted": 618158.700163161,
+      "residual": 6841.299836838967,
+      "absErrorPct": 1.0946079738942347,
+      "split": "test",
+      "area_sqft": 1770,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10817",
+      "actual": 528500,
+      "predicted": 554720.3193857467,
+      "residual": -26220.319385746727,
+      "absErrorPct": 4.961271406953023,
+      "split": "test",
+      "area_sqft": 1730,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10652",
+      "actual": 575000,
+      "predicted": 523156.9508391686,
+      "residual": 51843.049160831375,
+      "absErrorPct": 9.016182462753283,
+      "split": "test",
+      "area_sqft": 1120,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10836",
+      "actual": 984500,
+      "predicted": 943595.3266230114,
+      "residual": 40904.67337698862,
+      "absErrorPct": 4.154867788419362,
+      "split": "test",
+      "area_sqft": 2710,
+      "neighborhood_tier": "Prime"
+    },
+    {
+      "id": "MLS-10490",
+      "actual": 807000,
+      "predicted": 848762.9578521934,
+      "residual": -41762.95785219339,
+      "absErrorPct": 5.175087714026442,
+      "split": "test",
+      "area_sqft": 2820,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10415",
+      "actual": 656500,
+      "predicted": 674568.2702091273,
+      "residual": -18068.27020912734,
+      "absErrorPct": 2.752211760720082,
+      "split": "test",
+      "area_sqft": 2210,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10676",
+      "actual": 986000,
+      "predicted": 995617.0490582221,
+      "residual": -9617.049058222095,
+      "absErrorPct": 0.9753599450529508,
+      "split": "test",
+      "area_sqft": 2920,
+      "neighborhood_tier": "Prime"
+    },
+    {
+      "id": "MLS-10809",
+      "actual": 637500,
+      "predicted": 626493.0113807208,
+      "residual": 11006.988619279233,
+      "absErrorPct": 1.7265864500830168,
+      "split": "test",
+      "area_sqft": 2230,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10497",
+      "actual": 939000,
+      "predicted": 961896.1780688432,
+      "residual": -22896.178068843205,
+      "absErrorPct": 2.4383576218150376,
+      "split": "test",
+      "area_sqft": 2960,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10433",
+      "actual": 680000,
+      "predicted": 700373.9284574407,
+      "residual": -20373.928457440692,
+      "absErrorPct": 2.9961659496236313,
+      "split": "test",
+      "area_sqft": 2030,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10540",
+      "actual": 682000,
+      "predicted": 656769.1455491893,
+      "residual": 25230.8544508107,
+      "absErrorPct": 3.699538775778695,
+      "split": "test",
+      "area_sqft": 1940,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10417",
+      "actual": 735500,
+      "predicted": 733315.8765506983,
+      "residual": 2184.1234493016964,
+      "absErrorPct": 0.2969576409655604,
+      "split": "test",
+      "area_sqft": 1980,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10712",
+      "actual": 711500,
+      "predicted": 651731.9139624077,
+      "residual": 59768.086037592264,
+      "absErrorPct": 8.400293188698843,
+      "split": "test",
+      "area_sqft": 2100,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10427",
+      "actual": 792500,
+      "predicted": 801088.1421168592,
+      "residual": -8588.142116859206,
+      "absErrorPct": 1.0836772387204046,
+      "split": "test",
+      "area_sqft": 2630,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10843",
+      "actual": 474500,
+      "predicted": 513904.4997599402,
+      "residual": -39404.4997599402,
+      "absErrorPct": 8.304425660682865,
+      "split": "test",
+      "area_sqft": 1950,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10650",
+      "actual": 787000,
+      "predicted": 771655.0777440724,
+      "residual": 15344.92225592758,
+      "absErrorPct": 1.9497995242601756,
+      "split": "test",
+      "area_sqft": 2350,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10403",
+      "actual": 685500,
+      "predicted": 724604.500649339,
+      "residual": -39104.500649339054,
+      "absErrorPct": 5.7045223412602555,
+      "split": "test",
+      "area_sqft": 2210,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10725",
+      "actual": 1101000,
+      "predicted": 1080533.0655288105,
+      "residual": 20466.93447118951,
+      "absErrorPct": 1.8589404605985023,
+      "split": "test",
+      "area_sqft": 3140,
+      "neighborhood_tier": "Prime"
+    },
+    {
+      "id": "MLS-10945",
+      "actual": 814500,
+      "predicted": 783703.6205409811,
+      "residual": 30796.379459018935,
+      "absErrorPct": 3.781016508166843,
+      "split": "test",
+      "area_sqft": 2220,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10667",
+      "actual": 930500,
+      "predicted": 930372.8104684352,
+      "residual": 127.18953156482894,
+      "absErrorPct": 0.013668944821582906,
+      "split": "test",
+      "area_sqft": 2640,
+      "neighborhood_tier": "Prime"
+    },
+    {
+      "id": "MLS-10506",
+      "actual": 498000,
+      "predicted": 521112.504023069,
+      "residual": -23112.504023068992,
+      "absErrorPct": 4.641065064873291,
+      "split": "test",
+      "area_sqft": 1950,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10565",
+      "actual": 842000,
+      "predicted": 907646.5447669962,
+      "residual": -65646.54476699617,
+      "absErrorPct": 7.796501753800021,
+      "split": "test",
+      "area_sqft": 3070,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10800",
+      "actual": 937000,
+      "predicted": 949400.6802817122,
+      "residual": -12400.680281712208,
+      "absErrorPct": 1.323445067418592,
+      "split": "test",
+      "area_sqft": 3100,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10874",
+      "actual": 547500,
+      "predicted": 570167.1658379456,
+      "residual": -22667.16583794565,
+      "absErrorPct": 4.140121614236649,
+      "split": "test",
+      "area_sqft": 1980,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10535",
+      "actual": 490000,
+      "predicted": 470510.4125483877,
+      "residual": 19489.587451612286,
+      "absErrorPct": 3.97746682685965,
+      "split": "test",
+      "area_sqft": 1710,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10655",
+      "actual": 954000,
+      "predicted": 916883.8703694427,
+      "residual": 37116.12963055726,
+      "absErrorPct": 3.8905796258445764,
+      "split": "test",
+      "area_sqft": 2410,
+      "neighborhood_tier": "Prime"
+    },
+    {
+      "id": "MLS-10868",
+      "actual": 900500,
+      "predicted": 903142.6804866524,
+      "residual": -2642.680486652418,
+      "absErrorPct": 0.29346812733508254,
+      "split": "test",
+      "area_sqft": 2630,
+      "neighborhood_tier": "Established"
+    },
+    {
+      "id": "MLS-10738",
+      "actual": 594500,
+      "predicted": 600001.7363242585,
+      "residual": -5501.736324258498,
+      "absErrorPct": 0.9254392471418836,
+      "split": "test",
+      "area_sqft": 1940,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10549",
+      "actual": 515500,
+      "predicted": 544486.590736145,
+      "residual": -28986.590736145037,
+      "absErrorPct": 5.623004992462665,
+      "split": "test",
+      "area_sqft": 1940,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10686",
+      "actual": 689500,
+      "predicted": 686314.2625797971,
+      "residual": 3185.7374202029314,
+      "absErrorPct": 0.4620358840033258,
+      "split": "test",
+      "area_sqft": 2260,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10496",
+      "actual": 810000,
+      "predicted": 758047.2456363009,
+      "residual": 51952.75436369912,
+      "absErrorPct": 6.413920291814707,
+      "split": "test",
+      "area_sqft": 2480,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10766",
+      "actual": 530000,
+      "predicted": 531817.862030059,
+      "residual": -1817.8620300589828,
+      "absErrorPct": 0.3429928358601854,
+      "split": "test",
+      "area_sqft": 1930,
+      "neighborhood_tier": "Emerging"
+    },
+    {
+      "id": "MLS-10866",
+      "actual": 760500,
+      "predicted": 733740.8331508976,
+      "residual": 26759.16684910236,
+      "absErrorPct": 3.518628119540087,
+      "split": "test",
+      "area_sqft": 2570,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10646",
+      "actual": 694500,
+      "predicted": 670928.1501474744,
+      "residual": 23571.84985252563,
+      "absErrorPct": 3.3940748527754687,
+      "split": "test",
+      "area_sqft": 2260,
+      "neighborhood_tier": "Suburban"
+    },
+    {
+      "id": "MLS-10730",
+      "actual": 1110000,
+      "predicted": 1069193.8813310193,
+      "residual": 40806.118668980664,
+      "absErrorPct": 3.676226907115375,
+      "split": "test",
+      "area_sqft": 3530,
+      "neighborhood_tier": "Established"
+    }
+  ],
+  "residualHistogram": [
+    {
+      "binStart": -72128.41153531556,
+      "binEnd": -57879.09558986458,
+      "label": "$-65k",
+      "count": 8,
+      "normalExpected": 3.2001323758712896
+    },
+    {
+      "binStart": -57879.09558986458,
+      "binEnd": -43629.77964441359,
+      "label": "$-51k",
+      "count": 1,
+      "normalExpected": 6.679954910037555
+    },
+    {
+      "binStart": -43629.77964441359,
+      "binEnd": -29380.4636989626,
+      "label": "$-37k",
+      "count": 11,
+      "normalExpected": 11.497165257399372
+    },
+    {
+      "binStart": -29380.46369896261,
+      "binEnd": -15131.147753511623,
+      "label": "$-22k",
+      "count": 17,
+      "normalExpected": 16.31622449731011
+    },
+    {
+      "binStart": -15131.147753511621,
+      "binEnd": -881.831808060635,
+      "label": "$-8k",
+      "count": 23,
+      "normalExpected": 19.092386876470652
+    },
+    {
+      "binStart": -881.8318080606405,
+      "binEnd": 13367.484137390345,
+      "label": "+$6k",
+      "count": 18,
+      "normalExpected": 18.420967460893845
+    },
+    {
+      "binStart": 13367.484137390347,
+      "binEnd": 27616.800082841335,
+      "label": "+$20k",
+      "count": 15,
+      "normalExpected": 14.65467867186967
+    },
+    {
+      "binStart": 27616.800082841335,
+      "binEnd": 41866.11602829232,
+      "label": "+$35k",
+      "count": 9,
+      "normalExpected": 9.61284236371621
+    },
+    {
+      "binStart": 41866.11602829232,
+      "binEnd": 56115.43197374331,
+      "label": "+$49k",
+      "count": 5,
+      "normalExpected": 5.199229599382463
+    },
+    {
+      "binStart": 56115.43197374331,
+      "binEnd": 70364.7479191943,
+      "label": "+$63k",
+      "count": 2,
+      "normalExpected": 2.3186640459581125
+    },
+    {
+      "binStart": 70364.74791919428,
+      "binEnd": 84614.06386464527,
+      "label": "+$77k",
+      "count": 0,
+      "normalExpected": 0.8526058625779659
+    },
+    {
+      "binStart": 84614.06386464529,
+      "binEnd": 98863.37981009627,
+      "label": "+$92k",
+      "count": 0,
+      "normalExpected": 0.258505898348525
+    },
+    {
+      "binStart": 98863.37981009626,
+      "binEnd": 113112.69575554725,
+      "label": "+$106k",
+      "count": 1,
+      "normalExpected": 0.06462555036745336
+    }
+  ],
+  "cleaningAudit": {
+    "rawRowCount": 560,
+    "duplicatesRemoved": 12,
+    "missingValuesImputed": [
+      {
+        "field": "area_sqft",
+        "count": 4,
+        "method": "Median",
+        "fillValue": "2,375 sqft"
+      },
+      {
+        "field": "bathrooms",
+        "count": 8,
+        "method": "Median",
+        "fillValue": "2.5"
+      },
+      {
+        "field": "lot_size_sqft",
+        "count": 15,
+        "method": "Median",
+        "fillValue": "8,300 sqft"
+      },
+      {
+        "field": "garage_spaces",
+        "count": 11,
+        "method": "Median",
+        "fillValue": "2"
+      },
+      {
+        "field": "neighborhood_tier",
+        "count": 6,
+        "method": "Mode",
+        "fillValue": "Suburban"
+      }
+    ],
+    "totalMissingImputed": 44,
+    "rowsDroppedInvalidTarget": 0,
+    "outliersAffected": 3,
+    "outlierBounds": {
+      "priceLower": 150500,
+      "priceUpper": 1340500,
+      "areaLower": 750,
+      "areaUpper": 4030
+    },
+    "cleanedRowCount": 548
+  }
+}

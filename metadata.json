@@ -1,0 +1,6 @@
+{
+  "name": "ValuMetrics",
+  "description": "End-to-end residential house price prediction and linear regression analytics dashboard with data cleaning, feature importance, residual diagnostics, model persistence, and Streamlit/Colab deployment kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
